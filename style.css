@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+
+    background: linear-gradient(90deg,rgb(17, 12, 33),#12083d);
+    text-align: center;
+}
+
+.container{
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    
+}
+
+.game{
+    padding: 1rem;
+    background-color: #3e3954b1; 
+    width: 40vmin;
+    height: 40vmin;
+    border-radius: .5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2vmin;
+}
+
+.box{
+    height: 30%;
+    width: 30%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    border: none;
+    font-weight: 700;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    font-size: 8vmin;
+    color: red;
+    background-color:  #12083d; 
+}
+
+#reset{
+    width: 45vmin;
+    height: 4rem;
+    padding: 1rem;
+    border: none;
+    font-weight: 550;
+    text-align: center;
+    border-radius: 1rem;
+    color: rgb(11, 10, 10);
+    font-size: 1.23rem;
+    background: #fafaf9;
+}
+
+.box:hover{
+    background-color: chocolate;
+}
+
+#new-btn{
+    color: rgb(11, 10, 10);
+    background-color: #388E3C;
+    width: 45vmin;
+    height: 4rem;
+    padding: 1rem;
+    border: none;
+    font-weight: 550;
+    text-align: center;
+    border-radius: 1rem;
+    font-size: 1.23rem;
+    
+    
+}
+
+#msg{
+    font-size: 5vmin;
+    font-weight: 700;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.msg-container{
+    display: block;
+    transition: opacity 0.3s ease;
+    align-items: center;
+    margin-top: 3rem;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+
+.hide{
+    display: none;
+}
+
+h1{
+    font-size: 4rem;
+    color: rgb(230, 227, 227);
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#reset:hover{
+    background-color: #388E3C;
+    transform: scale(1.01);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#new-btn:hover{
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.O, .X{
+    height: 9vmin;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 16vmin;
+    border-radius: 1rem;
+    background:  #3e3954b1; 
+}
+
+.O-count, .X-count{
+    height: 7vmin;
+    width: 8vmin;
+    font-size: 2rem;
+    font-weight: 600;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #12083d;
+    border-radius: 1rem;
+}
+
+.O p{
+    font-size: 7vmin;
+    color: #388E3C;
+}
+
+.X p{
+    font-size: 6vmin;
+    color:pink ;
+}
